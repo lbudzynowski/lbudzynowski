@@ -1,35 +1,35 @@
 # Łukasz Budzynowski
 
-**Technical Program Leader • AI Workflow Architecture & Agentic Systems • IT Governance • Digital Transformation**
+**IT Programme Leadership • Implementation & Delivery • Vendor Management • IT Governance • Digital Transformation**
 
-Projektuję i prowadzę systemy od problemu do działającej produkcji — łącząc zarządzanie programami IT, architekturę rozwiązań, governance i bezpieczeństwo z praktycznym tworzeniem oprogramowania i automatyzacji.
+I lead IT programmes and systems from initial requirements to operational delivery, combining business and technical leadership with solution architecture, governance and security.
 
-Mam ponad 20 lat doświadczenia w pełnym cyklu życia systemów informatycznych: od analizy potrzeb, wymagań, dokumentacji i wyboru wykonawców, przez wdrożenia i odbiory, po utrzymanie, rozwój, ciągłość działania i nadzór nad środowiskami produkcyjnymi.
+I have more than 20 years of experience across the full IT systems lifecycle: needs analysis, requirements, procurement and vendor selection, implementation, acceptance, maintenance, development, business continuity and oversight of production environments.
 
-Równolegle buduję własne rozwiązania w Pythonie, Kotlinie, ESP-IDF i Bashu, pracuję z Linuxem, CI/CD, urządzeniami wbudowanymi i agentami AI. Projekty techniczne prowadzę w modelu GitHub-first: decyzja → kontrolowana implementacja → CI → przegląd → walidacja produkcyjna lub fizyczna.
+Alongside my professional work, I build independent software and automation projects using Python, Kotlin, ESP-IDF and Bash, with Linux, CI/CD, embedded devices and AI agents. My engineering approach is GitHub-first: decision, controlled implementation, CI, review, and production or physical validation.
 
 **Warsaw, Poland · Polish · English C2**
 
 ## Open to opportunities
 
-**Technical Program Leader · AI Adoption / Enablement · Head of IT · IT Programme Manager · System Owner**
+**Head of IT · IT Programme Manager · Technical Programme Leader · System Owner · Digital Transformation**
 
-Interesują mnie role łączące odpowiedzialność za systemy i produkty cyfrowe z transformacją organizacji, AI, governance, bezpieczeństwem i rzeczywistym dowożeniem rozwiązań.
+I am interested in roles combining accountability for IT systems and digital products with organisational transformation, governance, security and delivery.
 
-Najlepiej odnajduję się tam, gdzie trzeba połączyć perspektywę biznesową, organizacyjną i techniczną — uporządkować problem, zaprojektować sposób działania, zorganizować wykonanie, doprowadzić rozwiązanie do produkcji i później świadomie nim zarządzać.
+My strength is connecting business, organisational and technical perspectives: defining the problem, designing the operating model, coordinating execution, bringing systems into production and managing their lifecycle.
 
 ## What I do
 
-- strategia IT, governance i transformacja cyfrowa;
-- zarządzanie projektami, programami i pełnym cyklem życia systemów;
-- wdrażanie AI oraz projektowanie kontrolowanej współpracy ludzi z agentami AI;
-- zarządzanie zespołami, interesariuszami, dostawcami, ryzykiem i zmianą;
-- wymagania, OPZ, kryteria wyboru wykonawców i dokumentacja zamówień publicznych;
-- architektura, integracje, wdrożenia, utrzymanie i rozwój systemów;
-- bezpieczeństwo, ciągłość działania, monitoring i przygotowanie operacyjne;
-- Linux, Python, Bash, GTK, Kotlin, Android TV, ESP32 i automatyzacja;
-- GitHub Actions, GitLab CI/CD, testy, proces wydawniczy i kontrolowane wdrożenia;
-- NIS2/KSC, WCAG, UX oraz testowanie bezpieczeństwa aplikacji.
+- IT strategy, governance and digital transformation;
+- IT programme and project management, implementation and full systems lifecycle ownership;
+- Team, stakeholder and vendor coordination, risk and change management;
+- Requirements, statements of work, supplier selection criteria and public procurement documentation;
+- Solution architecture, integrations, implementation, operations and continuous improvement;
+- Security, business continuity, monitoring and operational readiness;
+- NIS2, Polish cybersecurity legislation (KSC), WCAG, UX and application security testing;
+- Independent engineering projects using Linux, Python, Bash, GTK, Kotlin, Android TV, ESP32 and automation;
+- GitHub Actions, GitLab CI/CD, automated testing, release management and controlled deployments;
+- Independent research and development of AI-assisted engineering workflows and controlled human–agent collaboration.
 
 ---
 
@@ -37,30 +37,31 @@ Najlepiej odnajduję się tam, gdzie trzeba połączyć perspektywę biznesową,
 
 ### [Linux Medical Device Bridge](https://github.com/lbudzynowski/linux-medical-device-bridge)
 
-Drugie życie urządzeń medycznych na współczesnym Linuksie: bezpośrednia integracja ciśnieniomierza **Omron HEM-7081-IT** i glukometru **Accu-Chek Instant 972 (mg/dL)**, bez telefonu i chmury producenta w rutynowym transferze.
+Giving existing medical devices a second life on modern Linux: direct integration of the **Omron HEM-7081-IT** blood pressure monitor and the **Accu-Chek Instant 972 (mg/dL)** glucose meter, without a phone or manufacturer cloud for routine transfers.
 
-W projekcie zidentyfikowano błąd porównywania trybów kanału HDP w BlueZ 5.85 i opracowano poprawkę dwóch porównań, która umożliwiła odbiór danych ze starszego Omrona. Niezależny odbiornik BLE wykorzystuje standardowy profil Glucose i kontrolowane połączenie z glukometrem. Oba tory zapisują dane najpierw lokalnie, a opcjonalny eksport korzysta z ograniczonej autoryzacji Google Sheets.
+The project identified a channel-mode comparison defect in BlueZ 5.85 HDP and developed a two-comparison correction that restored data transfer from the legacy Omron monitor. An independent BLE receiver uses the standard Glucose Service and controlled connection handling. Both pipelines store data locally first, with optional Google Sheets export using restricted authorisation.
 
-**Walidacja fizyczna:** świeże, zwykłe transfery z obu urządzeń potwierdzone w grudniu 2026 r. Publiczna dokumentacja zawiera architekturę, diagramy sekwencji, format bitowy IEEE 11073 SFLOAT i analizę historycznej alternatywnej ścieżki SPP. Uogólniony kod źródłowy, instrukcja instalacji i testy są publicznie dostępne jako **v0.1.0-preview**. Niezależna weryfikacja offline zakończyła się sukcesem (scenariusz Omron, 6 testów eksportera, 16 testów Accu-Chek oraz 20 przypadków BlueZ przed/po poprawce). Wdrożenie referencyjne działa produkcyjnie; instalacji uogólnionej wersji na czystym hoście jeszcze nie potwierdzono. Walidacja interoperacyjności nie jest walidacją kliniczną.
+**Physical validation:** fresh routine transfers from both devices were confirmed in December 2026 in the reference production deployment. The patched BlueZ component was also installed and tested on a second computer, as confirmed by the project owner. Public documentation includes architecture and sequence diagrams, IEEE 11073 SFLOAT bit layout and the historical alternative SPP investigation. The generalised source, installation guide and tests are available in [**v0.1.0-preview**](https://github.com/lbudzynowski/linux-medical-device-bridge/releases/tag/v0.1.0-preview). Independent offline validation and public CI passed (Omron session scenario, 6 exporter tests, 16 Accu-Chek tests and 20 BlueZ checks before/after the patch). Clean-host installation of the complete public preview remains unverified. Interoperability validation is not clinical validation.
 
-**Technologie:** Linux · BlueZ · Bluetooth Classic HDP · BLE/GATT · IEEE 11073 · Python · D-Bus · systemd · OAuth 2.0
+**Technology:** Linux · BlueZ · Bluetooth Classic HDP · BLE/GATT · IEEE 11073 · Python · D-Bus · systemd · OAuth 2.0
 
 <p align="center">
-  <a href="https://github.com/lbudzynowski/linux-medical-device-bridge"><img src="https://raw.githubusercontent.com/lbudzynowski/linux-medical-device-bridge/main/docs/architecture.svg" alt="Linux Medical Device Bridge — dwa niezależne tory odbioru danych, lokalny CSV i opcjonalny eksport do Google Sheets." width="95%"></a>
+  <a href="https://github.com/lbudzynowski/linux-medical-device-bridge"><img src="https://raw.githubusercontent.com/lbudzynowski/linux-medical-device-bridge/main/docs/architecture.svg" alt="Linux Medical Device Bridge — two independent data pipelines, local CSV and optional Google Sheets export." width="95%"></a>
 </p>
 
 [![Documentation](https://img.shields.io/badge/docs-EN%20%2F%20PL-blue)](https://github.com/lbudzynowski/linux-medical-device-bridge)
 [![Hardware interoperability](https://img.shields.io/badge/device%20interoperability-verified-238636)](https://github.com/lbudzynowski/linux-medical-device-bridge/blob/main/docs/protocols.md)
-[![Source preview](https://img.shields.io/badge/source-v0.1.0--preview-orange)](https://github.com/lbudzynowski/linux-medical-device-bridge/blob/main/docs/installation.md)
+[![Source preview](https://img.shields.io/badge/release-v0.1.0--preview-orange)](https://github.com/lbudzynowski/linux-medical-device-bridge/releases/tag/v0.1.0-preview)
+[![CI](https://github.com/lbudzynowski/linux-medical-device-bridge/actions/workflows/ci.yml/badge.svg)](https://github.com/lbudzynowski/linux-medical-device-bridge/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/License-MIT%20%2F%20GPL--2.0--or--later-blue)](https://github.com/lbudzynowski/linux-medical-device-bridge/blob/main/LICENSES/PROVENANCE.md)
 
 ### [Codex Usage Tray](https://github.com/lbudzynowski/codex-usage-tray)
 
-Wskaźnik dla Ubuntu GNOME pokazujący wykorzystanie limitów OpenAI Codex i integrujący lokalne funkcje Codex z pulpitem Linux.
+An Ubuntu GNOME tray indicator displaying OpenAI Codex usage limits and integrating local Codex functionality with the Linux desktop.
 
-Najnowsze wydanie **v0.2.1** obejmuje aplikację Python/GTK, klienta `codex app-server`, Codex Remote Control, kontrolowane blokowanie uśpienia podczas aktywnego połączenia, testy jednostkowe, GitHub Actions i instalowalną paczkę `.deb`.
+Release **v0.2.1** includes a Python/GTK application, a `codex app-server` client, Codex Remote Control, controlled sleep inhibition while connected, unit tests, GitHub Actions and an installable `.deb` package.
 
-Aplikacja nie odczytuje plików uwierzytelniających ani tokenów — korzysta z mechanizmów logowania zarządzanych przez Codex. Krótkotrwałe dane parowania nie są utrwalane ani logowane.
+The application does not read authentication files or tokens: authentication remains managed by Codex. Short-lived pairing information is neither persisted nor logged.
 
 [![Latest release](https://img.shields.io/github/v/release/lbudzynowski/codex-usage-tray)](https://github.com/lbudzynowski/codex-usage-tray/releases/latest)
 [![Tests](https://github.com/lbudzynowski/codex-usage-tray/actions/workflows/tests.yml/badge.svg)](https://github.com/lbudzynowski/codex-usage-tray/actions/workflows/tests.yml)
@@ -68,11 +69,11 @@ Aplikacja nie odczytuje plików uwierzytelniających ani tokenów — korzysta z
 
 ### [Bhola Pulse](https://github.com/lbudzynowski/bhola-pulse)
 
-Animowany dashboard telemetryczny dla Ubuntu GNOME na Wayland/XWayland.
+An animated system telemetry dashboard for Ubuntu GNOME on Wayland/XWayland.
 
-Jeden długo działający proces w Pythonie zasila atomowy cache współdzielony przez instancje Conky. Projekt monitoruje między innymi CPU, RAM, temperatury, dyski, zasilanie, sieć, zaporę oraz lokalne usługi, zachowując celowo ograniczony i zredagowany zakres danych.
+A single long-running Python process provides an atomic cache shared by Conky instances. The project monitors CPU, RAM, temperatures, storage, power, network, firewall and local services, deliberately limiting and sanitising the collected data.
 
-Dostępne są dwa niezależne style: graficzny **LARGE SHARP** oraz terminalowy **NERD MODE**. Wydanie obejmuje testowaną paczkę `.deb`, konfigurację zgodną z XDG, testy Python/Bash, kontrolę SHA-256, GitHub Actions oraz publikację przez Ubuntu PPA.
+Two independent styles are available: the graphical **LARGE SHARP** and the terminal-inspired **NERD MODE**. The project includes a tested `.deb` package, XDG-compatible configuration, Python/Bash tests, SHA-256 verification, GitHub Actions and distribution through an Ubuntu PPA.
 
 [![Latest release](https://img.shields.io/github/v/release/lbudzynowski/bhola-pulse)](https://github.com/lbudzynowski/bhola-pulse/releases/latest)
 [![CI](https://github.com/lbudzynowski/bhola-pulse/actions/workflows/ci.yml/badge.svg)](https://github.com/lbudzynowski/bhola-pulse/actions/workflows/ci.yml)
@@ -104,98 +105,98 @@ sudo apt install bhola-pulse
 
 ### Storytel TV Player
 
-Nieoficjalny klient Android TV / Google TV do słuchania audiobooków Storytel, rozwijany i realnie testowany na Sony Bravia.
+An unofficial Android TV / Google TV audiobook client for Storytel, developed and physically tested on a Sony Bravia television.
 
-Aplikacja obsługuje prawdziwe konto i półkę użytkownika, sterowanie pilotem, natywne odtwarzanie przez AndroidX Media3 / ExoPlayer, przewijanie oraz dwukierunkową synchronizację pozycji ze Storytel.
+The application supports a real account and library, remote-control navigation, native playback through AndroidX Media3 / ExoPlayer, seeking and bidirectional playback-position synchronisation with Storytel.
 
-Materiał sesji jest chroniony przez AES-256-GCM z kluczem w Android Keystore; cleartext HTTP i backup danych aplikacji są wyłączone. Projekt przeszedł utwardzanie bezpieczeństwa, Android lint, testy, GitHub Actions i proces stałego podpisywania wydań. Podpisana beta została fizycznie zainstalowana i zweryfikowana na Sony Bravia.
+Session material is protected using AES-256-GCM with a key in Android Keystore; cleartext HTTP and application data backup are disabled. The project has undergone security hardening, Android lint, tests, GitHub Actions and persistent release signing. A signed beta was physically installed and verified on Sony Bravia.
 
-**Technologie:** Kotlin · Jetpack Compose for TV · Media3 / ExoPlayer · Android Keystore · GitHub Actions
+**Technology:** Kotlin · Jetpack Compose for TV · Media3 / ExoPlayer · Android Keystore · GitHub Actions
 
-### Dashboard kalendarza e-paper
+### E-Paper Calendar Dashboard
 
-Urządzenie oparte na ESP32-S3 i panelu e-paper 3,97″, zaprojektowane jako autonomiczny i energooszczędny dashboard Google Calendar.
+A compact ESP32-S3 device with a 3.97-inch e-paper panel, designed as a standalone, low-power Google Calendar dashboard.
 
-Fizycznie zwalidowany prototyp obejmuje konfigurację Wi-Fi zapisywaną w NVS, synchronizację czasu NTP, pobieranie kalendarza przez HTTPS z weryfikacją certyfikatu, ograniczony kontrakt JSON, renderer UTF-8 z polskimi znakami oraz bezpieczne dwuslotowe OTA.
+The physically validated prototype includes Wi-Fi configuration stored in NVS, NTP time synchronisation, certificate-verified HTTPS calendar retrieval, a bounded JSON contract, UTF-8 rendering with Polish characters, and secure dual-slot OTA.
 
-OTA sprawdza tożsamość projektu, wersję, rozmiar i SHA-256 obrazu, zapisuje aktualizację do nieaktywnego slotu i wykorzystuje rollback bootloadera w przypadku nieudanego uruchomienia.
+OTA validates project identity, version, image size and SHA-256, writes updates to the inactive slot and uses bootloader rollback if the candidate fails to boot successfully.
 
 <p align="center">
   <a href="assets/epaper-calendar-dashboard/live-calendar-battery-redacted.webp">
-    <img src="assets/epaper-calendar-dashboard/live-calendar-battery-redacted.webp" alt="Działający dashboard Google Calendar na fizycznym prototypie e-paper. Wybrane dane zostały zredagowane." width="52%">
+    <img src="assets/epaper-calendar-dashboard/live-calendar-battery-redacted.webp" alt="Live Google Calendar dashboard on the physical e-paper prototype. Selected details have been redacted." width="52%">
   </a>
 </p>
 
-[Pełna historia projektu i galeria sprzętu →](projects/epaper-calendar-dashboard.md)
+[Full project history and hardware gallery →](projects/epaper-calendar-dashboard.md)
 
 ### Note20 Edge Vision
 
-Drugie życie Samsunga Galaxy Note20 Ultra 5G jako lokalnego węzła analizy obrazu AI. Stockowy Android zachował dostęp do kamery, ISP i kodeków, a ciężka ścieżka przetwarzania działała bezpośrednio na telefonie w Termuksie.
+Repurposing a Samsung Galaxy Note20 Ultra 5G as a local AI vision node. Stock Android retained access to the camera, ISP and codecs, while the intensive processing pipeline ran directly on the phone in Termux.
 
-Finalny pipeline: kamera H.264 → go2rtc → FFmpeg → persistent ncnn / MobileNet-SSD → smart motion gating → sprzętowe kodowanie H.264 przez Android MediaCodec → wynikowy RTSP. Dla wybranego ROI system pracował przy **10 FPS**, a cache znanych obiektów ograniczał niepotrzebne ponowne wywołania AI dla nieruchomych scen.
+Final pipeline: H.264 camera → go2rtc → FFmpeg → persistent ncnn / MobileNet-SSD → smart motion gating → hardware H.264 encoding via Android MediaCodec → output RTSP. For the selected ROI, the system operated at **10 FPS**, while a cache of known objects reduced unnecessary AI inference for static scenes.
 
-W testach na rzeczywistym obrazie MobileNet-SSD rozpoznawał **ludzi, samochody i psa**, zarówno w dzień, jak i w nocy. Kolorowe ramki rozróżniały nowe lub niestabilne obiekty, rozpoznane obiekty nieruchome oraz ruch przecinający obszar znanej detekcji. Końcowy lag użytkowy został oceniony jako znikomy.
+In tests using real camera footage, MobileNet-SSD recognised **people, cars and a dog**, both by day and at night. Coloured boxes distinguished new or unstable objects, recognised stationary objects and motion crossing the region of a known detection. Observed end-to-end latency was assessed as negligible for the intended use.
 
 <table>
   <tr>
     <td width="49%">
-      <a href="assets/note20-edge-vision/note20-edge-day.webp"><img src="assets/note20-edge-vision/note20-edge-day.webp" alt="Note20 Edge Vision — dzienny test detekcji i trackingu" width="100%"></a><br>
-      <sub><strong>Dzień</strong> — real-time detekcja i tracking na fizycznym Note20.</sub>
+      <a href="assets/note20-edge-vision/note20-edge-day.webp"><img src="assets/note20-edge-vision/note20-edge-day.webp" alt="Note20 Edge Vision — daytime detection and tracking test" width="100%"></a><br>
+      <sub><strong>Day</strong> — real-time detection and tracking on a physical Note20.</sub>
     </td>
     <td width="49%">
-      <a href="assets/note20-edge-vision/note20-edge-cow.webp"><img src="assets/note20-edge-vision/note20-edge-cow.webp" alt="Note20 Edge Vision — nocny false positive cow 25.0%" width="100%"></a><br>
-      <sub><strong>Noc</strong> — przykład false positive: <code>cow 25.0%</code>.</sub>
+      <a href="assets/note20-edge-vision/note20-edge-cow.webp"><img src="assets/note20-edge-vision/note20-edge-cow.webp" alt="Note20 Edge Vision — nighttime false positive cow 25.0%" width="100%"></a><br>
+      <sub><strong>Night</strong> — false positive example: <code>cow 25.0%</code>.</sub>
     </td>
   </tr>
 </table>
 
 https://github.com/user-attachments/assets/7f4532e3-7486-43b1-8808-8ede7f5f9818
 
-**Technologie:** Android · Termux · C++ · ncnn · MobileNet-SSD · FFmpeg · MediaCodec · go2rtc · RTSP
+**Technology:** Android · Termux · C++ · ncnn · MobileNet-SSD · FFmpeg · MediaCodec · go2rtc · RTSP
 
 ### QR-Audio
 
-Eksperymentalny system przechowywania danych audio bezpośrednio w jednym lub wielu kodach QR — bez pobierania nagrania z Internetu podczas odtwarzania.
+An experimental system for storing audio directly in one or more QR codes, without downloading audio from the Internet during playback.
 
-Androidowy klient wykorzystuje CameraX i lokalny model ML Kit do skanowania wielu części w dowolnej kolejności. Dane są składane, weryfikowane przez CRC32 i odtwarzane lokalnie.
+The Android client uses CameraX and an on-device ML Kit model to scan multiple parts in any order. Data is reassembled, verified using CRC32 and played locally.
 
-Projekt rozwinął własny format QRA1, generator kodów, protokół binarny, składanie wieloczęściowych danych oraz obsługę skanowania i odtwarzania binarnego QRA1.
+The project developed its own QRA1 format, QR generator, binary protocol, multipart assembly and binary QRA1 scanning and playback.
 
-**Technologie:** Android · CameraX · ML Kit · protokół binarny · CRC32 · działanie offline
+**Technology:** Android · CameraX · ML Kit · binary protocol · CRC32 · offline operation
 
 ### Yeti Smart Tag
 
-System identyfikatorów NFC dla psów połączonych z mobilnym profilem kontaktowym.
+An NFC identification system for dogs, linked to a mobile contact profile.
 
-Projekt obejmuje fizyczny NTAG213, modele OpenSCAD i druk 3D, responsywny profil internetowy, generator wielu profili, prywatny lokalny CRM w Pythonie/SQLite oraz kontrolowany proces publikacyjny z walidacją danych.
+The project includes a physical NTAG213 tag, OpenSCAD models and 3D printing, a responsive web profile, a multi-profile generator, a private local Python/SQLite CRM and a controlled publication process with data validation.
 
-Profil może — po świadomym użyciu funkcji **„Udostępnij lokalizację”** — pobrać położenie telefonu, pozwolić wybrać opiekuna i uruchomić ścieżkę powiadomienia SMS z lokalizacją znalazcy. Przepływ został sprawdzony na rzeczywistym telefonie: SMS dotarł po użyciu tej funkcji; samo otwarcie profilu nie wysyła wiadomości.
+When a finder deliberately uses **Share location**, the profile can obtain the phone's location, let the finder select a carer, and initiate an SMS notification containing the finder's location. This flow was verified on a real phone: an SMS arrived after using the feature; simply opening a profile does not send a message.
 
-Równolegle testujemy rozwiązanie taga wykorzystujące wiadomości SMS jako dodatkowy kanał powiadomień.
+An alternative tag solution using SMS as an additional notification channel is also being tested.
 
-Architektura rozdziela publiczny kod, szablony i dane demonstracyjne od rzeczywistych danych właścicieli i zwierząt. Projekt służy również jako praktyczne laboratorium prywatności, bezpiecznych wdrożeń i integracji usług.
+The architecture separates public code, templates and demonstration data from actual owner and pet information. The project is also a practical laboratory for privacy, secure deployment and service integration.
 
 ---
 
-## Jak pracuję z AI
+## How I work with AI
 
-Nie traktuję AI jako generatora kodu działającego bez nadzoru. Projektuję cały proces współpracy człowieka z agentami: rozdzielam planowanie, decyzje, wykonanie i walidację, a autonomię ograniczam do jasno określonych granic.
+I do not treat AI as an unsupervised code generator. In my independent projects, I design the entire human–agent collaboration process, separating planning, decisions, execution and validation, with autonomy limited to clearly defined boundaries.
 
-W praktyce oznacza to GitHub jako źródło prawdy dla kodu, małe i odwracalne zmiany, CI, przegląd różnic, walidację dokładnego SHA, izolowane środowiska wykonawcze i jawne bramki przed operacjami produkcyjnymi, destrukcyjnymi lub wywołującymi efekt fizyczny.
+In practice, that means GitHub as the source of truth for code, small reversible changes, CI, diff review, exact-SHA validation, isolated execution environments and explicit gates before production, destructive or physical-effect operations.
 
-### Continuity Bridge i pełne archiwum rozmów
+### Continuity Bridge and conversation archiving
 
-Continuity Bridge jest prywatnym systemem utrzymywania długotrwałej ciągłości pracy człowieka z AI. Rozdziela pamięć kuratorską od pełnych archiwów źródłowych i pozwala przenosić stan wielu projektów między kolejnymi rozmowami bez kopiowania wszystkiego do jednego promptu.
+Continuity Bridge is a private system for maintaining long-term continuity in human–AI collaboration. It separates curated knowledge from full source archives and supports multiple projects across conversations without copying everything into a single prompt.
 
-Bieżąca metoda pełnej archiwizacji **nie opiera się na DOM-ie**. Pełna widoczna gałąź rozmowy jest zamieniana na kanoniczny `conversation.json`; oryginalne pliki trafiają do osobnych katalogów assetów. Pakiet otrzymuje manifest SHA-256 i ZIP, jest zapisywany na Google Drive, odczytywany ponownie i weryfikowany pod kątem sum kontrolnych oraz integralności. Końcowy stan jest zamykany terminalnym sealem, tak aby późniejszy komunikat nie zmienił zawartości już uznanego za kompletne archiwum.
+The current full-archive method **does not rely on the DOM**. The full visible conversation branch is represented as a canonical `conversation.json`, with original files stored in separate asset directories. A SHA-256 manifest and ZIP package are created, uploaded to Google Drive, read back and checked for integrity. A terminal seal closes the archive so that later messages cannot alter the content already accepted as complete.
 
 ### Muza / MUSE-01
 
-Modułowy projekt osobistej asystentki AI: obecnie aplikacja desktopowa dla Ubuntu, docelowo również niewielki fizyczny robot drukowany w 3D.
+A modular personal AI assistant project: currently an Ubuntu desktop application, with a small 3D-printed physical robot as the longer-term goal.
 
-Działający prototyp Muza Desktop wykorzystuje Python, GTK 4 i przenośny rdzeń aplikacji. Integracje z API, mikrofonem, kamerą i audio nie są jeszcze deklarowane jako działające funkcje tego prototypu.
+The working Muza Desktop prototype uses Python, GTK 4 and a portable application core. API, microphone, camera and audio integrations are not yet claimed as working features of this prototype.
 
-Dla projektu działa również odizolowany self-hosted runner na miniPC: wykonuje testy Python/GTK i kontrolę granic środowiska bez dostępu do niepotrzebnych zasobów hosta. Projekt świadomie rozdziela publiczny kod od prywatnych danych i zasobów.
+A separate isolated self-hosted runner on a mini-PC runs Python/GTK tests and checks execution boundaries without access to unnecessary host resources. The project deliberately separates public code from private data and resources.
 
 ---
 
@@ -203,32 +204,34 @@ Dla projektu działa również odizolowany self-hosted runner na miniPC: wykonuj
 
 ### NIS2 / KSC programme
 
-Projekt przygotowania organizacji do wymagań NIS2/KSC prowadzony jako pełny program transformacyjny, a nie pojedynczy audyt zgodności.
+An organisational readiness initiative for NIS2 and Polish KSC requirements, designed as a full transformation programme rather than a single compliance audit.
 
-Zakres obejmuje analizę podstaw prawnych i luk, governance i RACI, strukturę programu, rejestry ryzyka, aktywów i dowodów, plan zespołu i odpowiedzialności, budżet, harmonogram, przygotowanie operacyjne oraz procesy obsługi incydentów i wymaganych kanałów współpracy.
+The scope includes legal and gap analysis, governance and RACI, programme structure, risk, asset and evidence registers, team and responsibility planning, budget, schedule, operational readiness, incident handling and required cooperation channels.
 
-Szczegóły organizacyjne i materiały robocze pozostają prywatne.
+Organisational details and working materials remain private.
 
 ### IT Systems — Case Studies
 
-W swojej pracy zawodowej przygotowywałem założenia, wymagania i dokumentację systemów informatycznych, prowadziłem wybór i nadzór wykonawców, odbiory, wdrożenia, rozwój oraz utrzymanie środowisk produkcyjnych.
+In my professional work, I have developed system concepts, requirements and documentation, led vendor selection and oversight, managed acceptance and implementation, and overseen development and production operations.
 
-Pracowałem między innymi przy:
+I contributed to the drafting of Poland's Act on the Integrated Qualifications System (ZSK) and worked on subsequent amendments. This was collaborative legislative work, not sole authorship.
 
-- Zintegrowanym Rejestrze Kwalifikacji — ZRK;
-- systemie Ekonomicznych Losów Absolwentów — ELA;
-- rozwiązaniach Zintegrowanego Systemu Kwalifikacji — ZSK;
-- wdrożeniu i utrzymaniu EZD RP;
-- systemach webowych, integracjach, chmurze i automatyzacji procesów operacyjnych.
+Selected systems and initiatives:
+
+- Integrated Qualifications Register (ZRK);
+- Polish Graduate Tracking System (ELA);
+- Integrated Qualifications System (ZSK) solutions;
+- Implementation and maintenance of the EZD RP electronic document management system;
+- Web systems, integrations, cloud services and operational process automation.
 
 ---
 
 ## Upstream contributions
 
-Poza własnymi repozytoriami zgłaszam odtwarzalne błędy, regresje, problemy dokumentacyjne i propozycje funkcji bezpośrednio do projektów, których używam.
+Beyond my own repositories, I report reproducible defects, regressions, documentation issues and feature proposals directly to the projects I use.
 
 - **Chromium**
-  - [#556290470 — Chrome Canary touchpad scrolling regression](https://issues.chromium.org/issues/556290470) — problem odizolowany do stanu profilu/Variations i zgłoszony wraz z reprodukcją, obejściem oraz powiązaniem z istniejącym zgłoszeniem Chromium i odpowiadającą mu zmianą w kodzie.
+  - [#556290470 — Chrome Canary touchpad scrolling regression](https://issues.chromium.org/issues/556290470) — isolated to profile/Variations state and reported with reproduction steps, a workaround, and links to an existing Chromium report and the corresponding code change.
 
 - **OpenAI / Codex**
   - [#38863 — Codex Desktop on Linux defaults spellcheck to en-US and flags Polish text as misspelled](https://github.com/openai/codex/issues/38863)
@@ -258,7 +261,7 @@ Poza własnymi repozytoriami zgłaszam odtwarzalne błędy, regresje, problemy d
 
 ### Repo Security Scanner
 
-Prywatny, centralny system audytu bezpieczeństwa repozytoriów. Obecny `main` obejmuje rzeczywisty pilot Gitleaks w modelu tylko do odczytu oraz kontrolę bezpieczeństwa zdalnych wdrożeń. Szerszy zestaw skanerów i uniwersalna bramka bezpieczeństwa wydań są rozwijane osobnymi zmianami i nie są przedstawiane jako ukończone funkcje.
+A private central repository security audit system. The current `main` includes a working read-only Gitleaks pilot and checks for secure remote deployments. Additional scanners and a universal release security gate are under separate development and are not presented as completed features.
 
 ### Put.io Skip Intro TV
 
@@ -288,7 +291,7 @@ Mini-PC based environment with Linux, containers, local reverse proxying, monito
 
 `Python` · `Bash` · `Linux` · `Ubuntu` · `GTK 3/4` · `Git` · `GitHub Actions` · `GitLab CI/CD` · `Docker` · `systemd` · `Redmine` · `FastAPI` · `Google Apps Script` · `Kotlin` · `Android TV` · `Jetpack Compose` · `ESP-IDF` · `ESP32-S3` · `OpenSCAD`
 
-**Praktyki inżynierskie:** CI/CD · proces wydawniczy · przegląd kodu · modelowanie zagrożeń · śledzenie pochodzenia artefaktów przez SHA-256 · fail-closed · minimalne uprawnienia · testy automatyczne · walidacja sprzętowa · niezależny odczyt kontrolny po wdrożeniu
+**Engineering practices:** CI/CD · release management · code review · threat modelling · SHA-256 artifact provenance · fail-closed design · least privilege · automated testing · hardware validation · independent post-deployment readback
 
 ## Contact
 
