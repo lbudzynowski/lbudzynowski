@@ -35,6 +35,23 @@ Najlepiej odnajduję się tam, gdzie trzeba połączyć perspektywę biznesową,
 
 ## Featured public software
 
+### [Linux Medical Device Bridge](https://github.com/lbudzynowski/linux-medical-device-bridge)
+
+Drugie życie urządzeń medycznych na współczesnym Linuksie: bezpośrednia integracja ciśnieniomierza **Omron HEM-7081-IT** i glukometru **Accu-Chek Instant 972 (mg/dL)**, bez telefonu i chmury producenta w rutynowym transferze.
+
+W projekcie zidentyfikowano błąd porównywania trybów kanału HDP w BlueZ 5.85 i opracowano poprawkę dwóch porównań, która umożliwiła odbiór danych ze starszego Omrona. Niezależny odbiornik BLE wykorzystuje standardowy profil Glucose i kontrolowane połączenie z glukometrem. Oba tory zapisują dane najpierw lokalnie, a opcjonalny eksport korzysta z ograniczonej autoryzacji Google Sheets.
+
+**Walidacja fizyczna:** świeże, zwykłe transfery z obu urządzeń potwierdzone w grudniu 2026 r. Publiczna dokumentacja zawiera architekturę, diagramy sekwencji, format bitowy IEEE 11073 SFLOAT i analizę historycznej alternatywnej ścieżki SPP. Uogólniony kod i testy są w przeglądzie przed wydaniem; walidacja interoperacyjności nie jest walidacją kliniczną.
+
+**Technologie:** Linux · BlueZ · Bluetooth Classic HDP · BLE/GATT · IEEE 11073 · Python · D-Bus · systemd · OAuth 2.0
+
+<p align="center">
+  <a href="https://github.com/lbudzynowski/linux-medical-device-bridge"><img src="https://raw.githubusercontent.com/lbudzynowski/linux-medical-device-bridge/main/docs/architecture.svg" alt="Linux Medical Device Bridge — dwa niezależne tory odbioru danych, lokalny CSV i opcjonalny eksport do Google Sheets." width="95%"></a>
+</p>
+
+[![Documentation](https://img.shields.io/badge/docs-EN%20%2F%20PL-blue)](https://github.com/lbudzynowski/linux-medical-device-bridge)
+[![Hardware interoperability](https://img.shields.io/badge/device%20interoperability-verified-238636)](https://github.com/lbudzynowski/linux-medical-device-bridge/blob/main/docs/protocols.md)
+
 ### [Codex Usage Tray](https://github.com/lbudzynowski/codex-usage-tray)
 
 Wskaźnik dla Ubuntu GNOME pokazujący wykorzystanie limitów OpenAI Codex i integrujący lokalne funkcje Codex z pulpitem Linux.
