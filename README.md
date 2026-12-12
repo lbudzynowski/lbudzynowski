@@ -2,6 +2,8 @@
 
 **IT Programme Leadership • Implementation & Delivery • Vendor Management • IT Governance • Digital Transformation**
 
+**Featured projects:** [Linux Medical Device Bridge](https://github.com/lbudzynowski/linux-medical-device-bridge) · [Bhola Pulse](https://github.com/lbudzynowski/bhola-pulse) · [Codex Usage Tray](https://github.com/lbudzynowski/codex-usage-tray)
+
 I lead IT programmes and systems from initial requirements to operational delivery, combining business and technical leadership with solution architecture, governance and security.
 
 I have more than 20 years of experience across the full IT systems lifecycle: needs analysis, requirements, procurement and vendor selection, implementation, acceptance, maintenance, development, business continuity and oversight of production environments.
@@ -79,6 +81,8 @@ Two independent styles are available: the graphical **LARGE SHARP** and the term
 [![CI](https://github.com/lbudzynowski/bhola-pulse/actions/workflows/ci.yml/badge.svg)](https://github.com/lbudzynowski/bhola-pulse/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/lbudzynowski/bhola-pulse/blob/main/LICENSE)
 [![Ubuntu PPA](https://img.shields.io/badge/PPA-lbudzynowski%2Fapps-E95420?logo=ubuntu&logoColor=white)](https://launchpad.net/~lbudzynowski/+archive/ubuntu/apps)
+
+> **Ubuntu 26.04 compatibility:** The published Bhola Pulse v0.1.2 package may fail to draw the dashboard with Conky 1.22.2. A successful `--check` does not verify that the dashboard renders. See the [compatibility guide](https://github.com/lbudzynowski/bhola-pulse/blob/main/docs/hardware-and-optional-integrations.md) before installing via the PPA.
 
 ```bash
 sudo add-apt-repository ppa:lbudzynowski/apps
