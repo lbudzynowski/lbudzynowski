@@ -41,7 +41,7 @@ Drugie życie urządzeń medycznych na współczesnym Linuksie: bezpośrednia in
 
 W projekcie zidentyfikowano błąd porównywania trybów kanału HDP w BlueZ 5.85 i opracowano poprawkę dwóch porównań, która umożliwiła odbiór danych ze starszego Omrona. Niezależny odbiornik BLE wykorzystuje standardowy profil Glucose i kontrolowane połączenie z glukometrem. Oba tory zapisują dane najpierw lokalnie, a opcjonalny eksport korzysta z ograniczonej autoryzacji Google Sheets.
 
-**Walidacja fizyczna:** świeże, zwykłe transfery z obu urządzeń potwierdzone w grudniu 2026 r. Publiczna dokumentacja zawiera architekturę, diagramy sekwencji, format bitowy IEEE 11073 SFLOAT i analizę historycznej alternatywnej ścieżki SPP. Uogólniony kod i testy są w przeglądzie przed wydaniem; walidacja interoperacyjności nie jest walidacją kliniczną.
+**Walidacja fizyczna:** świeże, zwykłe transfery z obu urządzeń potwierdzone w grudniu 2026 r. Publiczna dokumentacja zawiera architekturę, diagramy sekwencji, format bitowy IEEE 11073 SFLOAT i analizę historycznej alternatywnej ścieżki SPP. Uogólniony kod źródłowy, instrukcja instalacji i testy są publicznie dostępne jako **v0.1.0-preview**. Niezależna weryfikacja offline zakończyła się sukcesem (scenariusz Omron, 6 testów eksportera, 16 testów Accu-Chek oraz 20 przypadków BlueZ przed/po poprawce). Wdrożenie referencyjne działa produkcyjnie; instalacji uogólnionej wersji na czystym hoście jeszcze nie potwierdzono. Walidacja interoperacyjności nie jest walidacją kliniczną.
 
 **Technologie:** Linux · BlueZ · Bluetooth Classic HDP · BLE/GATT · IEEE 11073 · Python · D-Bus · systemd · OAuth 2.0
 
@@ -51,6 +51,8 @@ W projekcie zidentyfikowano błąd porównywania trybów kanału HDP w BlueZ 5.8
 
 [![Documentation](https://img.shields.io/badge/docs-EN%20%2F%20PL-blue)](https://github.com/lbudzynowski/linux-medical-device-bridge)
 [![Hardware interoperability](https://img.shields.io/badge/device%20interoperability-verified-238636)](https://github.com/lbudzynowski/linux-medical-device-bridge/blob/main/docs/protocols.md)
+[![Source preview](https://img.shields.io/badge/source-v0.1.0--preview-orange)](https://github.com/lbudzynowski/linux-medical-device-bridge/blob/main/docs/installation.md)
+[![License](https://img.shields.io/badge/License-MIT%20%2F%20GPL--2.0--or--later-blue)](https://github.com/lbudzynowski/linux-medical-device-bridge/blob/main/LICENSES/PROVENANCE.md)
 
 ### [Codex Usage Tray](https://github.com/lbudzynowski/codex-usage-tray)
 
