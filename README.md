@@ -2,7 +2,7 @@
 
 **IT Programme Leadership • Implementation & Delivery • Vendor Management • IT Governance • Digital Transformation**
 
-**Featured projects:** [Linux Medical Device Bridge](https://github.com/lbudzynowski/linux-medical-device-bridge) · [Bhola Pulse](https://github.com/lbudzynowski/bhola-pulse) · [Codex Usage Tray](https://github.com/lbudzynowski/codex-usage-tray)
+**Featured projects:** [Linux Medical Device Bridge](https://github.com/lbudzynowski/linux-medical-device-bridge) · [Mutter KMS](https://github.com/lbudzynowski/mutter-kms-connector-fix) · [ath10k QCA6174](https://github.com/lbudzynowski/ath10k-qca6174-dma-fix) · [Bhola Pulse](https://github.com/lbudzynowski/bhola-pulse) · [Codex Usage Tray](https://github.com/lbudzynowski/codex-usage-tray)
 
 I lead IT programmes and systems from initial requirements to operational delivery, combining business and technical leadership with solution architecture, governance and security.
 
@@ -56,6 +56,28 @@ The project identified a channel-mode comparison defect in BlueZ 5.85 HDP and de
 [![Source preview](https://img.shields.io/badge/release-v0.1.0--preview-orange)](https://github.com/lbudzynowski/linux-medical-device-bridge/releases/tag/v0.1.0-preview)
 [![CI](https://github.com/lbudzynowski/linux-medical-device-bridge/actions/workflows/ci.yml/badge.svg)](https://github.com/lbudzynowski/linux-medical-device-bridge/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/License-MIT%20%2F%20GPL--2.0--or--later-blue)](https://github.com/lbudzynowski/linux-medical-device-bridge/blob/main/LICENSES/PROVENANCE.md)
+
+### [Mutter KMS connector lifetime](https://github.com/lbudzynowski/mutter-kms-connector-fix)
+
+Reproduction and adaptation of Peter Uithoven's connector-reference lifetime fix to Mutter 51.0 on Ubuntu 26.10, addressing a GNOME Wayland compositor assertion observed around external DisplayPort connector changes.
+
+The local adaptation transfers reference ownership to the KMS implementation task. Independent isolated CI verified the exact Ubuntu source, passed **286 tests with zero failures**, and completed a successful four-package installation and rollback exercise in a container. No matching compositor abort recurred in the recorded reconnect and suspend/resume test windows on the reference laptop. Long-suspend display wake and USB-C UCSI errors remain unresolved; the exact physical MST scenario and graphical-session rollback are not independently validated.
+
+**Technology:** C · GNOME Mutter · Wayland · DRM/KMS · Meson · Debian packaging · GitHub Actions
+
+[Public research follow-up — Ubuntu LP #2170900](https://bugs.launchpad.net/ubuntu/+source/mutter/+bug/2170900/comments/2) · [Reproduction and evidence](https://github.com/lbudzynowski/mutter-kms-connector-fix)
+
+### [ath10k QCA6174 isolated DMA experiment](https://github.com/lbudzynowski/ath10k-qca6174-dma-fix)
+
+Linux wireless driver investigation of Intel IOMMU write-protection faults associated with protected management-frame transmission on a Qualcomm Atheros QCA6174 adapter. DMA tracing and controlled negative experiments correlated the fault with the IOVA page of a transmit mapping before completion or unmap.
+
+A narrowly scoped isolated-page DMA workaround retained WPA3 / PMF and enabled IOMMU translation. Repeated reconnect tests in strict and default queued-invalidation modes and the same-host follow-up showed no matching DMAR fault during the recorded windows. A peer-statistics timeout remains. Independent isolated CI verified compilation and on-disk rollback, including injected file-operation failures; working-network rollback on hardware and safe DMA quiescence during reset remain open.
+
+**Technology:** C · Linux kernel modules · ath10k · DMA/IOMMU · ftrace · WPA3/PMF · GitHub Actions
+
+[Public research follow-up — linux-wireless / ath10k](https://lore.kernel.org/all/CALmxZEMKtR-A467EU2dzYODt7hkij4Sd2t0Z8En=LsJZFsoedQ@mail.gmail.com/) · [Reproduction and evidence](https://github.com/lbudzynowski/ath10k-qca6174-dma-fix)
+
+> Both projects are experimental downstream research, with version-specific reproduction instructions, independent isolated-build review, evidence and rollback documentation. Neither is an accepted upstream fix or an installation recommendation for other systems.
 
 ### [Codex Usage Tray](https://github.com/lbudzynowski/codex-usage-tray)
 
@@ -234,6 +256,12 @@ Selected systems and initiatives:
 
 Beyond my own repositories, I report reproducible defects, regressions, documentation issues and feature proposals directly to the projects I use.
 
+- **Ubuntu / GNOME Mutter**
+  - [LP #2170900 — downstream Mutter 51.0 reproduction](https://bugs.launchpad.net/ubuntu/+source/mutter/+bug/2170900/comments/2) — published follow-up to Peter Uithoven's report with local adaptation, test evidence and a reproducible build; not an upstream acceptance.
+
+- **Linux wireless / ath10k**
+  - [QCA6174 DMA write-protection fault — research follow-up](https://lore.kernel.org/all/CALmxZEMKtR-A467EU2dzYODt7hkij4Sd2t0Z8En=LsJZFsoedQ@mail.gmail.com/) — published observations from protected management-frame TX tracing and isolated DMA-page experiments in response to existing reports; not a claim of an identical root cause or an accepted kernel fix.
+
 - **Chromium**
   - [#556290470 — Chrome Canary touchpad scrolling regression](https://issues.chromium.org/issues/556290470) — isolated to profile/Variations state and reported with reproduction steps, a workaround, and links to an existing Chromium report and the corresponding code change.
 
@@ -293,7 +321,7 @@ Mini-PC based environment with Linux, containers, local reverse proxying, monito
 
 ## Technology
 
-`Python` · `Bash` · `Linux` · `Ubuntu` · `GTK 3/4` · `Git` · `GitHub Actions` · `GitLab CI/CD` · `Docker` · `systemd` · `Redmine` · `FastAPI` · `Google Apps Script` · `Kotlin` · `Android TV` · `Jetpack Compose` · `ESP-IDF` · `ESP32-S3` · `OpenSCAD`
+`Python` · `C` · `Bash` · `Linux` · `Linux kernel` · `DRM/KMS` · `DMA/IOMMU` · `Ubuntu` · `GTK 3/4` · `Git` · `GitHub Actions` · `GitLab CI/CD` · `Docker` · `systemd` · `Redmine` · `FastAPI` · `Google Apps Script` · `Kotlin` · `Android TV` · `Jetpack Compose` · `ESP-IDF` · `ESP32-S3` · `OpenSCAD`
 
 **Engineering practices:** CI/CD · release management · code review · threat modelling · SHA-256 artifact provenance · fail-closed design · least privilege · automated testing · hardware validation · independent post-deployment readback
 
