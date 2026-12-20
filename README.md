@@ -71,7 +71,7 @@ The local adaptation transfers reference ownership to the KMS implementation tas
 
 Linux wireless driver investigation of Intel IOMMU write-protection faults associated with protected management-frame transmission on a Qualcomm Atheros QCA6174 adapter. DMA tracing and controlled negative experiments correlated the fault with the IOVA page of a transmit mapping before completion or unmap.
 
-A narrowly scoped isolated-page DMA workaround retained WPA3 / PMF and enabled IOMMU translation. Repeated reconnect tests in strict and default queued-invalidation modes and the same-host follow-up showed no matching DMAR fault during the recorded windows. A peer-statistics timeout remains. Independent isolated CI verified compilation and on-disk rollback, including injected file-operation failures; working-network rollback on hardware and safe DMA quiescence during reset remain open.
+The experimental workaround kept WPA3, PMF and IOMMU protection enabled. On one laptop, five reconnect cycles in the default DMA-FQ mode and a later same-host log check showed no matching DMAR faults in those observation windows. A peer-statistics timeout remains. Independent isolated CI verified compilation and on-disk rollback, including injected file-operation failures; working-network rollback on hardware and safe DMA quiescence during reset remain open.
 
 **Technology:** C · Linux kernel modules · ath10k · DMA/IOMMU · ftrace · WPA3/PMF · GitHub Actions
 
